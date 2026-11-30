@@ -21,13 +21,16 @@ type Conference = {
   dblp: string;
 };
 
-const selectedConferences: Conference[] = [{ id: "vtc-2027-spring-recent-results", short: "VTC", year: 2027, name: "IEEE Vehicular Technology Conference", deadline: "2027-02-01T23:59:00-12:00", notification: "2027-03-15T23:59:00-12:00", estimated: false, timezone: "AoE (assumed)", dateLabel: "June 20–23, 2027", location: "Hamburg, Germany", topics: ["Wireless", "Mobile"], rank: "B", round: "Spring · Recent Results", note: "Official Recent Results track: submission February 1, 2027; acceptance notification March 15; final paper April 15. Exact times and timezone are not specified on the homepage; countdown assumes end-of-day AoE. Verify the submission portal before submitting.", url: "https://events.vtsociety.org/vtc2027-spring/", dblp: "https://dblp.org/db/conf/vtc/" },
+const selectedConferences: Conference[] = [
+  {id: "secon-2026",short: "SECON",year: 2026,name: "IEEE International Conference on Sensing, Communication, and Networking",deadline: "2025-12-30T23:59:00-12:00",notification: "2026-03-06T23:59:00-12:00",estimated: false,timezone: "AoE (assumed)",dateLabel: "June 3–5, 2026",location: "Pisa, Italy",topics: ["Wireless","Mobile"],rank: "B",note: "Archived official SECON 2026 CFP: abstract registration and paper submission December 30, 2025; acceptance March 6, 2026; camera-ready April 16. Exact cutoff/timezone unspecified; timestamps assume end-of-day AoE.",url: "https://secon2026.ieee-secon.org/call-papers",dblp: "https://dblp.org/db/conf/secon/"},
+  {id: "noms-2027",short: "NOMS",year: 2027,name: "IEEE/IFIP Network Operations and Management Symposium",deadline: "2026-11-30T23:59:00-12:00",notification: "2027-02-15T23:59:00-12:00",estimated: false,timezone: "AoE (assumed)",dateLabel: "May 10–14, 2027",location: "Montreal, Canada",topics: ["Management","Internet"],rank: "B",round: "Technical session",note: "Official NOMS 2027 technical-session CFP: registration and submission November 30, 2026 (firm, extended from November 9); acceptance February 15, 2027; camera-ready February 28. Exact cutoff/timezone unspecified on authors/CFP pages; countdown assumes 23:59 AoE. Experience-session papers have a separate December 15 deadline.",url: "https://noms2027.ieee-noms.org/authors",dblp: "https://dblp.org/db/conf/noms/"},
+{ id: "vtc-2027-spring-recent-results", short: "VTC", year: 2027, name: "IEEE Vehicular Technology Conference", deadline: "2027-02-01T23:59:00-12:00", notification: "2027-03-15T23:59:00-12:00", estimated: false, timezone: "AoE (assumed)", dateLabel: "June 20–23, 2027", location: "Hamburg, Germany", topics: ["Wireless", "Mobile"], rank: "B", round: "Spring · Recent Results", note: "Official Recent Results track: submission February 1, 2027; acceptance notification March 15; final paper April 15. Exact times and timezone are not specified on the homepage; countdown assumes end-of-day AoE. Verify the submission portal before submitting.", url: "https://events.vtsociety.org/vtc2027-spring/", dblp: "https://dblp.org/db/conf/vtc/" },
   {
     id: "icdcs-2027", short: "ICDCS", year: 2027,
     name: "IEEE International Conference on Distributed Computing Systems",
-    deadline: "2027-01-21T23:59:00-12:00", notification: "2027-04-27T23:59:00-12:00", estimated: true, timezone: "AoE",
+    deadline: "2027-01-13T23:59:00-12:00", notification: "2027-04-18T23:59:00-12:00", estimated: false, timezone: "AoE",
     dateLabel: "July 5–8, 2027", location: "Melbourne, Australia", topics: ["Systems", "Datacenter"], rank: "A",
-    note: "Conference dates are official; submission and notification are estimates based on ICDCS 2026 while the 2027 CFP remains TBA.", url: "https://icdcs2027.icdcs.org/", dblp: "https://dblp.org/db/conf/icdcs/",
+    note: "Official ICDCS 2027 research track: abstract registration January 6; paper submission January 13 (no extensions); early rejection March 11; acceptance April 18; camera-ready May 5. Dates are AoE; countdown uses 23:59.", url: "https://icdcs2027.icdcs.org/calls/call-for-research-papers/", dblp: "https://dblp.org/db/conf/icdcs/",
   },
   {
     id: "asiaccs-2027-cycle-1", short: "ASIA CCS", year: 2027,
@@ -140,7 +143,7 @@ const selectedConferences: Conference[] = [{ id: "vtc-2027-spring-recent-results
     name: "IEEE/IFIP Network Operations and Management Symposium",
     deadline: "2025-10-27T23:59:00-12:00", notification: "2026-01-18T23:59:00-12:00", timezone: "AoE",
     dateLabel: "May 18–22, 2026", location: "Rome, Italy", topics: ["Management", "Internet"], rank: "B",
-    note: "Archived NOMS 2026 main-track record; NOMS is biennial, so its next edition is outside the 2025–2027 window.", url: "https://noms2026.ieee-noms.org/", dblp: "https://dblp.org/db/conf/noms/",
+    note: "Archived NOMS 2026 main-track record. See the separate NOMS 2027 technical-session entry for the next edition.", url: "https://noms2026.ieee-noms.org/", dblp: "https://dblp.org/db/conf/noms/",
   },
   {
     id: "netsoft-next", short: "NetSoft", year: 2027, name: "IEEE Conference on Network Softwarization",
@@ -368,7 +371,7 @@ const rankedNetworkingVenueSeeds: RankedVenueSeed[] = [
   ["mobihoc", "MobiHoc", "ACM International Symposium on Theory, Algorithmic Foundations, and Protocol Design for Mobile Networks", "B", "https://www.sigmobile.org/mobihoc/", "mobihoc", ["Wireless", "Mobile"]],
   ["pam", "PAM", "Passive and Active Measurement Conference", "B", "https://www.pamconference.org/", "pam", ["Measurement", "Internet"]],
   ["pimrc", "PIMRC", "IEEE International Symposium on Personal, Indoor and Mobile Radio Communications", "B", "https://pimrc2027.ieee-pimrc.org/", "pimrc", ["Wireless", "Mobile"]],
-  ["secon", "SECON", "IEEE International Conference on Sensing, Communication, and Networking", "B", "https://secon2026.ieee-secon.org/", "secon", ["Wireless", "Mobile"]],
+  ["secon", "SECON", "IEEE International Conference on Sensing, Communication, and Networking", "B", "https://secon2027.ieee-secon.org/call-papers", "secon", ["Wireless", "Mobile"]],
   ["vtc", "VTC", "IEEE Vehicular Technology Conference", "B", "https://events.vtsociety.org/vtc2027-spring/", "vtc", ["Wireless", "Mobile"]],
   ["wcnc", "WCNC", "IEEE Wireless Communications and Networking Conference", "B", "https://wcnc2027.ieee-wcnc.org/", "wcnc", ["Wireless", "Internet"]],
   ["wimob", "WiMob", "IEEE International Conference on Wireless and Mobile Computing, Networking and Communications", "B", "https://wimob.org/", "wimob", ["Wireless", "Mobile"]],
@@ -392,7 +395,7 @@ const rankedVenuePredictions: Record<string, Pick<Conference, "deadline" | "noti
   mobihoc: { deadline: "2027-03-15T23:59:00-12:00", notification: "2027-05-20T23:59:00-12:00" },
   pam: { deadline: "2026-10-20T23:59:00-12:00", notification: "2026-12-10T23:59:00-12:00" },
   pimrc: { deadline: "2027-03-15T23:59:00-12:00", notification: "2027-06-15T23:59:00-12:00" },
-  secon: { deadline: "2027-03-31T23:59:00-12:00", notification: "2027-05-31T23:59:00-12:00" },
+  secon: { deadline: "2026-11-30T23:59:00-12:00", notification: "2027-02-15T23:59:00-12:00", estimated: false, timezone: "AoE (assumed)", dateLabel: "May 5–7, 2027", location: "Lisbon, Portugal", note: "Official SECON 2027 CFP: submission November 30, 2026; acceptance February 15, 2027; camera-ready March 15. Exact cutoff and timezone are not stated on the CFP page; countdown assumes 23:59 AoE. The December 30, 2025 deadline belongs to SECON 2026." },
   vtc: { deadline: "2026-09-30T23:59:00-12:00", notification: "2026-12-20T23:59:00-12:00", estimated: false, dateLabel: "June 20–23, 2027", location: "Hamburg, Germany", note: "Official VTC2027-Spring regular-paper and notification dates." },
   wcnc: { deadline: "2026-09-25T23:59:00-12:00", notification: "2026-12-15T23:59:00-12:00" },
   wimob: { deadline: "2027-05-15T23:59:00-12:00", notification: "2027-07-15T23:59:00-12:00" },
@@ -586,7 +589,7 @@ export default function Home() {
           </div>
 
           <div className="axis-row"><span>Now</span><span>+60d</span><span>+120d</span><span>+180d</span><span>+240d</span></div>
-          <footer><span>{view === "deadlines" ? `Source registry · ${filtered.length} shown · ${conferences.length} tracked deadlines · ${distinctConferenceCount} conferences` : view === "watchlist" ? `Personal watchlist · ${filtered.length} shown · ${watchlistIds.length} saved` : `Decision tracker · ${filtered.length} shown · ${decisionIds.length} pending`}</span><span>Updated 6 November 2026</span></footer>
+          <footer><span>{view === "deadlines" ? `Source registry · ${filtered.length} shown · ${conferences.length} tracked deadlines · ${distinctConferenceCount} conferences` : view === "watchlist" ? `Personal watchlist · ${filtered.length} shown · ${watchlistIds.length} saved` : `Decision tracker · ${filtered.length} shown · ${decisionIds.length} pending`}</span><span>Updated 30 November 2026</span></footer>
         </section>
       </div>
     </main>
