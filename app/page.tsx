@@ -22,6 +22,12 @@ type Conference = {
 };
 
 const selectedConferences: Conference[] = [
+  {
+    id: "ecrts-2027", short: "ECRTS", year: 2027, name: "European Conference on Real-Time Systems",
+    deadline: "2027-02-26T23:59:00-12:00", estimated: false, timezone: "AoE",
+    dateLabel: "July 13–16, 2027", location: "Prague, Czech Republic", topics: ["Real-Time", "Systems"], rank: "Unranked",
+    note: "Official ECRTS 2027 paper submission deadline.", url: "https://www.ecrts.org/submission-instructions/", dblp: "https://dblp.org/db/conf/ecrts/",
+  },
   {id: "secon-2026",short: "SECON",year: 2026,name: "IEEE International Conference on Sensing, Communication, and Networking",deadline: "2025-12-30T23:59:00-12:00",notification: "2026-03-06T23:59:00-12:00",estimated: false,timezone: "AoE (assumed)",dateLabel: "June 3–5, 2026",location: "Pisa, Italy",topics: ["Wireless","Mobile"],rank: "B",note: "Archived official SECON 2026 CFP: abstract registration and paper submission December 30, 2025; acceptance March 6, 2026; camera-ready April 16. Exact cutoff/timezone unspecified; timestamps assume end-of-day AoE.",url: "https://secon2026.ieee-secon.org/call-papers",dblp: "https://dblp.org/db/conf/secon/"},
   {id: "noms-2027",short: "NOMS",year: 2027,name: "IEEE/IFIP Network Operations and Management Symposium",deadline: "2026-11-30T23:59:00-12:00",notification: "2027-02-15T23:59:00-12:00",estimated: false,timezone: "AoE (assumed)",dateLabel: "May 10–14, 2027",location: "Montreal, Canada",topics: ["Management","Internet"],rank: "B",round: "Technical session",note: "Official NOMS 2027 technical-session CFP: registration and submission November 30, 2026 (firm, extended from November 9); acceptance February 15, 2027; camera-ready February 28. Exact cutoff/timezone unspecified on authors/CFP pages; countdown assumes 23:59 AoE. Experience-session papers have a separate December 15 deadline.",url: "https://noms2027.ieee-noms.org/authors",dblp: "https://dblp.org/db/conf/noms/"},
 { id: "vtc-2027-spring-recent-results", short: "VTC", year: 2027, name: "IEEE Vehicular Technology Conference", deadline: "2027-02-01T23:59:00-12:00", notification: "2027-03-15T23:59:00-12:00", estimated: false, timezone: "AoE (assumed)", dateLabel: "June 20–23, 2027", location: "Hamburg, Germany", topics: ["Wireless", "Mobile"], rank: "B", round: "Spring · Recent Results", note: "Official Recent Results track: submission February 1, 2027; acceptance notification March 15; final paper April 15. Exact times and timezone are not specified on the homepage; countdown assumes end-of-day AoE. Verify the submission portal before submitting.", url: "https://events.vtsociety.org/vtc2027-spring/", dblp: "https://dblp.org/db/conf/vtc/" },
@@ -254,31 +260,32 @@ const selectedConferences: Conference[] = [
   {
     id: "imc-2027-cycle-1", short: "IMC", year: 2027,
     name: "ACM Internet Measurement Conference",
-    deadline: "2026-11-20T23:59:00-12:00", notification: "2027-03-17T23:59:00-12:00", estimated: true, timezone: "AoE",
-    dateLabel: "Autumn 2027", location: "TBA", topics: ["Measurement", "Internet"], rank: "A", round: "Cycle 1",
-    note: "Estimated from IMC's two-cycle 2026 schedule; the official 2027 CFP is not yet posted.", url: "https://www.sigcomm.org/events/imc-conference/", dblp: "https://dblp.org/db/conf/imc/",
+    deadline: "2026-11-17T23:59:00-12:00", notification: "2027-02-25", estimated: false, timezone: "AoE",
+    dateLabel: "October 25–29, 2027", location: "Atlanta, GA, USA", topics: ["Measurement", "Internet"], rank: "A", round: "Cycle 1",
+    note: "Official IMC 2027 Cycle 1 schedule. Paper registration is due November 10, 2026, at 23:59 AoE.", url: "https://conferences.sigcomm.org/imc/2027/submission-instructions/", dblp: "https://dblp.org/db/conf/imc/",
   },
   {
     id: "imc-2027-cycle-2", short: "IMC", year: 2027,
     name: "ACM Internet Measurement Conference",
-    deadline: "2027-04-29T23:59:00-12:00", notification: "2027-08-04T23:59:00-12:00", estimated: true, timezone: "AoE",
-    dateLabel: "Autumn 2027", location: "TBA", topics: ["Measurement", "Internet"], rank: "A", round: "Cycle 2",
-    note: "Estimated from IMC's two-cycle 2026 schedule; the official 2027 CFP is not yet posted.", url: "https://www.sigcomm.org/events/imc-conference/", dblp: "https://dblp.org/db/conf/imc/",
+    deadline: "2027-04-07T23:59:00-12:00", notification: "2027-07-22", estimated: false, timezone: "AoE",
+    dateLabel: "October 25–29, 2027", location: "Atlanta, GA, USA", topics: ["Measurement", "Internet"], rank: "A", round: "Cycle 2",
+    note: "Official IMC 2027 Cycle 2 schedule. Paper registration is due March 31, 2027, at 23:59 AoE.", url: "https://conferences.sigcomm.org/imc/2027/submission-instructions/", dblp: "https://dblp.org/db/conf/imc/",
   },
   {
     id: "nsdi-2027-spring",
     short: "NSDI",
     year: 2027,
     name: "USENIX Symposium on Networked Systems Design and Implementation",
-    deadline: "2026-09-17T23:59:00-12:00",
-    timezone: "AoE",
-    dateLabel: "Spring 2027",
-    location: "TBA",
+    deadline: "2026-09-17T23:59:00-04:00",
+    notification: "2026-12-08",
+    timezone: "EDT",
+    dateLabel: "May 11–13, 2027",
+    location: "Providence, RI, USA",
     topics: ["Systems", "Datacenter"],
     rank: "A*",
-    round: "Spring deadline",
-    note: "Expected cycle placeholder—confirm the final date on the official CFP before submitting.",
-    url: "https://www.usenix.org/conferences/byname/85",
+    round: "Fall deadline",
+    note: "Official NSDI ’27 fall cycle. The row ID is retained for existing saved entries.",
+    url: "https://www.usenix.org/conference/nsdi27/call-for-papers",
     dblp: "https://dblp.org/db/conf/nsdi/",
   },
   {
@@ -286,14 +293,14 @@ const selectedConferences: Conference[] = [
     short: "INFOCOM",
     year: 2027,
     name: "IEEE International Conference on Computer Communications",
-    deadline: "2026-07-31T23:59:00-04:00",
-    timezone: "EDT",
-    dateLabel: "May 17–20, 2027",
-    location: "Toronto, Canada",
+    deadline: "2026-07-31",
+    timezone: "Time zone not published",
+    dateLabel: "May 24–27, 2027",
+    location: "Honolulu, HI, USA",
     topics: ["Wireless", "Internet"],
     rank: "A*",
-    note: "Paper submission follows abstract registration; consult the official site for the active cycle.",
-    url: "https://infocom2027.ieee-infocom.org/",
+    note: "Conference details and paper submission date from IEEE ComSoc.",
+    url: "https://www.comsoc.org/conferences-events/ieee-international-conference-computer-communications-2027",
     dblp: "https://dblp.org/db/conf/infocom/",
   },
   {
@@ -301,15 +308,15 @@ const selectedConferences: Conference[] = [
     short: "SIGCOMM",
     year: 2027,
     name: "ACM Special Interest Group on Data Communication Annual Conference",
-    deadline: "2027-01-30T23:59:00-12:00",
-    estimated: true,
+    deadline: "2027-02-02",
+    estimated: false,
     timezone: "AoE",
     dateLabel: "August 8–12, 2027",
     location: "Bangkok, Thailand",
     topics: ["Internet", "Systems"],
     rank: "A*",
-    note: "Official conference dates and location: August 8–12, 2027 at Queen Sirikit National Convention Center, Bangkok. Submission deadline is an estimated winter-cycle placeholder; the official 2027 CFP dates are TBA.",
-    url: "https://conferences.sigcomm.org/sigcomm/2027/",
+    note: "Official conference dates and location: August 8–12, 2027 at Queen Sirikit National Convention Center, Bangkok. The main-track deadline is February 2 AoE; the instructions do not state a cutoff time.",
+    url: "https://conferences.sigcomm.org/sigcomm/2027/submission/",
     dblp: "https://dblp.org/db/conf/sigcomm/",
   },
   {
@@ -383,13 +390,13 @@ const rankedVenuePredictions: Record<string, Pick<Conference, "deadline" | "noti
   mobisys: { deadline: "2026-12-04T23:59:00-12:00", notification: "2027-03-06T23:59:00-12:00", estimated: false, dateLabel: "2027 · conference dates TBA", location: "Ho Chi Minh City, Vietnam", note: "Official MobiSys 2027 CFP: abstract registration November 27, 2026 and paper submission December 4, 2026, both 23:59 AoE. Early rejection January 26, 2027; rebuttal February 8–12; final decision March 6 (time not specified); camera-ready April 14. Notification time shown uses end-of-day AoE." },
   mswim: { deadline: "2027-06-12T23:59:00-12:00", notification: "2027-08-01T23:59:00-12:00" },
   cnsm: { deadline: "2027-05-31T23:59:00-12:00", notification: "2027-07-15T23:59:00-12:00" },
-  dcoss: { deadline: "2027-01-20T23:59:00-12:00", notification: "2027-03-20T23:59:00-12:00" },
+  dcoss: { deadline: "2027-01-27", notification: "2027-03-28", estimated: false, timezone: "Time zone not published", dateLabel: "June 21–23, 2027", location: "Montreal, Canada", note: "January 20 is abstract registration, not full-paper submission. Camera-ready is April 15.", url: "https://dcoss.org/" },
   ewsn: { deadline: "2026-10-01T23:59:00-12:00", notification: "2026-12-15T23:59:00-12:00" },
   icccn: { deadline: "2027-02-10T23:59:00-12:00", notification: "2027-04-15T23:59:00-12:00" },
   icnp: { deadline: "2027-05-20T23:59:00-12:00", notification: "2027-07-25T23:59:00-12:00" },
   ccnc: { deadline: "2026-09-18T23:59:00-12:00", notification: "2026-10-30T23:59:00-12:00" },
   im: { deadline: "2026-09-04T23:59:00-12:00", notification: "2026-12-15T23:59:00-12:00" },
-  iwcmc: { deadline: "2027-01-15T23:59:00-12:00", notification: "2027-03-15T23:59:00-12:00" },
+  iwcmc: { deadline: "2027-01-15", notification: "2027-03-30", estimated: false, timezone: "Time zone not published", dateLabel: "June 13–18, 2027", location: "Barcelona, Spain", note: "Official IWCMC 2027 dates; the organizer does not specify a cutoff clock or zone.", url: "https://iwcmc.org/2027/" },
   iwqos: { deadline: "2027-02-15T23:59:00-12:00", notification: "2027-04-15T23:59:00-12:00" },
   mass: { deadline: "2027-04-20T23:59:00-12:00", notification: "2027-06-15T23:59:00-12:00" },
   mobihoc: { deadline: "2027-03-15T23:59:00-12:00", notification: "2027-05-20T23:59:00-12:00" },
@@ -418,8 +425,18 @@ const distinctConferenceCount = new Set(
 const topics = ["Internet", "Systems", "Wireless", "Security", "Measurement", "Mobile", "Datacenter", "Management", "Reliability", "Real-Time", "Emerging"];
 type View = "deadlines" | "watchlist" | "decisions";
 
+function isDateOnly(value: string) {
+  return /^\d{4}-\d{2}-\d{2}$/.test(value);
+}
+
 function timeLeft(deadline: string | undefined, now: number | null) {
   if (!deadline) return { ended: false, announced: false, text: "Dates TBA", days: 240 };
+  if (isDateOnly(deadline)) {
+    // Keep the row visible until the published day has ended everywhere.
+    // This is a display boundary, not a claimed submission cutoff.
+    const ended = now !== null && now >= Date.parse(deadline) + 36 * 3600000;
+    return { ended, text: ended ? "Date passed" : "Time not published", days: 0 };
+  }
   if (now === null) return { ended: false, text: "Calculating…", days: 0 };
   const distance = new Date(deadline).getTime() - now;
   if (distance <= 0) return { ended: true, text: "Deadline passed", days: 0 };
@@ -432,10 +449,11 @@ function timeLeft(deadline: string | undefined, now: number | null) {
 function sourceDateLabel(deadline: string | undefined) {
   if (!deadline) return "TBA";
   const months = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
-  const match = deadline.match(/^(\d{4})-(\d{2})-(\d{2})T(\d{2}):(\d{2})/);
+  const match = deadline.match(/^(\d{4})-(\d{2})-(\d{2})(?:T(\d{2}):(\d{2}))?/);
   if (!match) return deadline;
   const [, year, month, day, hour, minute] = match;
-  return `${months[Number(month) - 1]} ${Number(day)}, ${year}, ${hour}:${minute}`;
+  const date = `${months[Number(month) - 1]} ${Number(day)}, ${year}`;
+  return hour && minute ? `${date}, ${hour}:${minute}` : date;
 }
 
 const labelPalette = [
@@ -460,7 +478,7 @@ function conferenceDisplayName(conf: Conference) {
 }
 
 function calendarHref(conf: Conference) {
-  if (!conf.deadline) return "";
+  if (!conf.deadline || isDateOnly(conf.deadline)) return "";
   const stamp = new Date(conf.deadline).toISOString().replace(/[-:]/g, "").replace(/\.\d{3}/, "");
   const details = `Submission deadline for ${conf.name}. Verify details at ${conf.url}`;
   const ics = [
@@ -575,14 +593,16 @@ export default function Home() {
           <div className="timeline-list">
             {filtered.map((conf) => {
               const rolling = conf.timezone === "Rolling";
-              const countdown = rolling ? { ended: false, text: view === "decisions" ? "Under peer review" : "Open anytime", days: 240 } : timeLeft(view === "decisions" ? conf.notification : conf.deadline, now);
+              const milestone = view === "decisions" ? conf.notification : conf.deadline;
+              const dateOnly = milestone !== undefined && isDateOnly(milestone);
+              const countdown = rolling ? { ended: false, text: view === "decisions" ? "Under peer review" : "Open anytime", days: 240 } : timeLeft(milestone, now);
               const position = Math.max(2, Math.min(96, (countdown.days / 240) * 100));
               return <article className={`timeline-row ${countdown.ended ? "past" : ""}`} key={conf.id}>
                 <div className="timeline-name"><a href={conf.url} target="_blank" rel="noreferrer">{conferenceDisplayName(conf)} ↗</a><span>{conf.location} · {conf.topics.join(" / ")}</span>{view !== "deadlines" && <div className="custom-tags">{(customTags[conf.id] ?? []).map((tag) => <button key={tag} style={labelStyle(tag)} onClick={() => removeTag(conf.id, tag)} title={`Remove ${tag}`}>#{tag} ×</button>)}<form onSubmit={(event) => { event.preventDefault(); addTag(conf.id); }}><input aria-label={view === "decisions" ? `Assign student or label to ${conferenceDisplayName(conf)}` : `Add label to ${conferenceDisplayName(conf)}`} placeholder={view === "decisions" ? "Student / label…" : "Add label…"} value={tagDrafts[conf.id] ?? ""} onChange={(event) => setTagDrafts((current) => ({ ...current, [conf.id]: event.target.value }))} /><button type="submit" aria-label={view === "decisions" ? `Assign to ${conferenceDisplayName(conf)}` : `Add label to ${conferenceDisplayName(conf)}`}>+</button></form></div>}</div>
                 <div className="timeline-rank">CORE {conf.rank}</div>
-                <div className="deadline-track" aria-label={rolling ? "Rolling submissions; no fixed deadline" : `${countdown.days} days until ${view === "decisions" ? "notification" : "submission"}`}><span className="track-fill" style={{ width: `${position}%` }} /><i style={{ left: `${position}%` }} /></div>
+                <div className="deadline-track" style={dateOnly ? { visibility: "hidden" } : undefined} aria-hidden={dateOnly || undefined} aria-label={rolling ? "Rolling submissions; no fixed deadline" : `${countdown.days} days until ${view === "decisions" ? "notification" : "submission"}`}><span className="track-fill" style={{ width: `${position}%` }} /><i style={{ left: `${position}%` }} /></div>
                 <div className="timeline-count"><strong>{countdown.text}{conf.estimated ? " · EST." : ""}</strong>{rolling ? <><span>Regular papers · Rolling submissions</span><span>Notification · After peer review</span></> : <><span>{conf.estimated ? "Estimated submit" : "Submit"} · {sourceDateLabel(conf.deadline)} · {conf.timezone}</span><span>{conf.estimated ? "Estimated notification" : "Notification"} · {conf.notification ? sourceDateLabel(conf.notification) : "TBA"}</span></>}</div>
-                <div className="timeline-actions"><button className={watchlistIds.includes(conf.id) ? "pin-button active" : "pin-button"} onClick={() => toggleWatchlist(conf.id)} aria-pressed={watchlistIds.includes(conf.id)}>{watchlistIds.includes(conf.id) ? (view === "watchlist" ? "Remove ×" : "Saved ✓") : "+ Watch"}</button><button className={decisionIds.includes(conf.id) ? "decision-button active" : "decision-button"} onClick={() => toggleDecision(conf.id)} aria-pressed={decisionIds.includes(conf.id)}>{decisionIds.includes(conf.id) ? (view === "decisions" ? "Remove ×" : "Awaiting ✓") : "+ Await"}</button><a href={conf.dblp} target="_blank" rel="noreferrer">DBLP</a>{conf.deadline && !conf.estimated && <a href={calendarHref(conf)} download={`${conf.id}.ics`}>iCal ↓</a>}</div>
+                <div className="timeline-actions"><button className={watchlistIds.includes(conf.id) ? "pin-button active" : "pin-button"} onClick={() => toggleWatchlist(conf.id)} aria-pressed={watchlistIds.includes(conf.id)}>{watchlistIds.includes(conf.id) ? (view === "watchlist" ? "Remove ×" : "Saved ✓") : "+ Watch"}</button><button className={decisionIds.includes(conf.id) ? "decision-button active" : "decision-button"} onClick={() => toggleDecision(conf.id)} aria-pressed={decisionIds.includes(conf.id)}>{decisionIds.includes(conf.id) ? (view === "decisions" ? "Remove ×" : "Awaiting ✓") : "+ Await"}</button><a href={conf.dblp} target="_blank" rel="noreferrer">DBLP</a>{conf.deadline && !isDateOnly(conf.deadline) && !conf.estimated && <a href={calendarHref(conf)} download={`${conf.id}.ics`}>iCal ↓</a>}</div>
               </article>;
             })}
             {!filtered.length && <div className="empty-state"><strong>{view === "watchlist" && !watchlistIds.length ? "Your watchlist is empty." : view === "decisions" && !decisionIds.length ? "No decisions are being tracked." : "No deadlines found."}</strong><span>{view === "watchlist" && !watchlistIds.length ? "Open All deadlines and select + Watch to add conferences." : view === "decisions" && !decisionIds.length ? "Open All deadlines and select + Await after submitting a paper." : "Reset the filters to restore the full queue."}</span>{view !== "deadlines" && !(view === "watchlist" ? watchlistIds.length : decisionIds.length) && <button className="empty-action" onClick={() => setView("deadlines")}>Browse all deadlines</button>}</div>}
